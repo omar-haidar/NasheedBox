@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:ordering="together">
+    <objectAnimator
+        android:propertyName="translateY"
+        android:valueFrom="-240"
+        android:valueTo="0"
+        android:valueType="floatType"
+        android:duration="450" android:startOffset="140"
+        android:interpolator="@android:interpolator/overshoot" />
+</set>

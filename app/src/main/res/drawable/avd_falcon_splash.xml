@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_falcon_splash_vector">
+
+    <target android:name="head"       android:animation="@animator/falcon_head_pop" />
+    <target android:name="band"       android:animation="@animator/falcon_band_drop" />
+    <target android:name="cup_left"   android:animation="@animator/falcon_cup_left_in" />
+    <target android:name="cup_right"  android:animation="@animator/falcon_cup_right_in" />
+    <target android:name="eye_left"   android:animation="@animator/falcon_eye_blink" />
+    <target android:name="eye_right"  android:animation="@animator/falcon_eye_blink" />
+</animated-vector>
