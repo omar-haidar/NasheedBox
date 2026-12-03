@@ -14,8 +14,8 @@
         android:enableOnBackInvokedCallback="true"
         android:theme="@style/AppTheme">
         <activity 
-            android:name="MainActivity"
-            android:theme="@string/Theme.NasheedBox.Starting"
+            android:name=".MainActivity"
+            android:theme="@style/Theme.NasheedBox.Starting"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|fontScale"
             android:exported="true">
             <intent-filter>

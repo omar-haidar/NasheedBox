@@ -1,29 +1,7 @@
 
-import java.util.Properties
-import java.io.FileInputStream
-
 plugins {
     alias(libs.plugins.android.application)
 }
-
-val keystorePropsFile = rootProject.file("release.properties")
-val keystoreProps = Properties()
-
-if (keystorePropsFile.exists()) {
-    keystoreProps.load(FileInputStream(keystorePropsFile))
-}
-
-val hasValidSigningProps = keystorePropsFile.exists().also { exists ->
-    if (exists) {
-        FileInputStream(keystorePropsFile).use { keystoreProps.load(it) }
-    }
-}.let {
-    listOf("storeFile", "storePassword", 
-            "keyAlias", "keyPassword").all { key ->
-        keystoreProps[key] != null
-    }
-}
-
 
 android {
     namespace = "io.github.omar.nasheedbox"
@@ -33,24 +11,13 @@ android {
     lint {
         checkReleaseBuilds = false
     }
-        
-    signingConfigs {
-        if (hasValidSigningProps) {
-            create("release") {
-                storeFile = rootProject.file(keystoreProps["storeFile"] as String)
-                storePassword = keystoreProps["storePassword"] as String
-                keyAlias = keystoreProps["keyAlias"] as String
-                keyPassword = keystoreProps["keyPassword"] as String
-            }
-        }
-    }
 
     defaultConfig {
         applicationId = "io.github.omar.nasheedbox"
         minSdk = 23 
         targetSdk = 36  
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
         
         vectorDrawables { 
             useSupportLibrary = true
@@ -64,10 +31,8 @@ android {
 
     buildTypes {
         release {
-            if (hasValidSigningProps) {
-                signingConfig = signingConfigs.getByName("release")
-            }
             isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
@@ -136,7 +101,7 @@ tasks.withType<JavaCompile> {
 
 dependencies {
 
-
+    implementation(libs.androidx.splashscreen)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.android.material)
