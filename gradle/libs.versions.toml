@@ -1,12 +1,14 @@
 [versions]
-agp = "9.3.1"
+agp = "9.4.1"
 kotlin = "2.3.21"
 appcompat = "1.8.0"
 constraintlayout = "2.1.4"
 material = "1.14.0"
 startupRuntime = "1.1.1"
 interpolator = "1.0.0"
-splashscreen = "1.0.1"
+splashscreen = "1.2.0"
+media3Grimm = "1.0.0-alpha04"
+androidxMedia = "1.8.0"
 
 [libraries]
 androidx-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splashscreen" }
@@ -15,6 +17,11 @@ androidx-constraintlayout = { group = "androidx.constraintlayout", name = "const
 android-material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 androidx-startup-runtime = { group = "androidx.startup", name = "startup-runtime", version.ref = "startupRuntime" }
 androidx-interpolator = { group = "androidx.interpolator", name = "interpolator", version.ref = "interpolator" }
+
+media3-exoplayer = { group = "com.github.grimmthejow.media", name = "media3-exoplayer", version.ref = "media3Grimm" }
+media3-session = { group = "com.github.grimmthejow.media", name = "media3-session", version.ref = "media3Grimm" }
+androidx-media = { group = "androidx.media", name = "media", version.ref = "androidxMedia" }
+
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

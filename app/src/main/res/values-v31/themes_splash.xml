@@ -4,7 +4,7 @@
     <style name="Theme.NasheedBox.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/avd_falcon_splash</item>
-        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="windowSplashScreenAnimationDuration">2700</item>
         <item name="postSplashScreenTheme">@style/AppTheme</item>
     </style>
 </resources>
