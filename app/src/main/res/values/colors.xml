@@ -1,2 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <!-- Material 3 Seed Color: #52A0EC -->
+    <!-- Light Color Scheme generated from seed #52A0EC -->
+    <color name="seed">#52A0EC</color>
+    <color name="colorPrimary">#00629E</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#D0E4FF</color>
+    <color name="colorOnPrimaryContainer">#001D34</color>
+
+    <color name="colorSecondary">#535F70</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#D7E3F7</color>
+    <color name="colorOnSecondaryContainer">#101C2B</color>
+
+    <color name="colorTertiary">#6B5778</color>
+    <color name="colorOnTertiary">#FFFFFF</color>
+    <color name="colorTertiaryContainer">#F2DAFF</color>
+    <color name="colorOnTertiaryContainer">#251432</color>
+
+    <color name="colorError">#BA1A1A</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorErrorContainer">#FFDAD6</color>
+    <color name="colorOnErrorContainer">#410002</color>
+
+    <color name="colorBackground">#F8F9FA</color>
+    <color name="colorOnBackground">#191C1E</color>
+    <color name="colorSurface">#F8F9FA</color>
+    <color name="colorOnSurface">#191C1E</color>
+    <color name="colorSurfaceVariant">#DFE2EB</color>
+    <color name="colorOnSurfaceVariant">#43474E</color>
+    <color name="colorOutline">#73777F</color>
+    <color name="colorOutlineVariant">#C3C7CF</color>
+
+    <!-- Splash background matching Light Container or Light Surface -->
+    <color name="splash_background">#D0E4FF</color>
+</resources>
