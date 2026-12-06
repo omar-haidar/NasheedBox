@@ -10,82 +10,20 @@
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <androidx.constraintlayout.widget.ConstraintLayout
-            android:id="@+id/constraint"
+        <com.google.android.material.search.SearchBar
+            android:id="@+id/search_bar"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
-
-            <LinearLayout
-                android:id="@+id/toolbar"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="16dp"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent">
-
-                <com.google.android.material.imageview.ShapeableImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    app:shapeAppearance="@style/ShapeAppearance.Material3.Corner.Medium"
-                    app:srcCompat="@drawable/ic_falcon_splash_static" />
-
-                <com.google.android.material.textview.MaterialTextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="8dp"
-                    android:text="@string/app_name"
-                    android:textAppearance="@style/TextAppearance.Material3.ActionBar.Title"
-                    android:textColor="?attr/colorOnSurface"
-                    android:textStyle="bold" />
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="0dp"
-                    android:layout_weight="1" />
-
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:gravity="center_vertical|end"
-                    android:orientation="horizontal">
-
-                    <com.google.android.material.imageview.ShapeableImageView
-                        android:layout_width="38dp"
-                        android:layout_height="38dp"
-                        android:background="?colorSurfaceContainerHigh"
-                        app:contentPadding="8dp"
-                        app:shapeAppearance="@style/ShapeAppearance.Material3.Corner.Full"
-                        app:srcCompat="@drawable/settings" />
-
-
-                </LinearLayout>
-
-            </LinearLayout>
-
-            <com.google.android.material.search.SearchBar
-                android:id="@+id/search_bar"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginHorizontal="16dp"
-                android:hint="Search your nasheed..."
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/toolbar" />
-
-
-        </androidx.constraintlayout.widget.ConstraintLayout>
+            android:layout_height="56dp"
+            android:layout_marginHorizontal="16dp"
+            android:hint="Search your nasheed..." />
 
         <com.google.android.material.card.MaterialCardView
             style="@style/Widget.Material3.CardView.Filled"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_margin="16dp"
             app:cardBackgroundColor="?colorSurfaceContainerHigh"
-            app:cardCornerRadius="24dp"
-            android:layout_margin="16dp">
+            app:cardCornerRadius="24dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -98,8 +36,8 @@
                     android:layout_height="match_parent"
                     android:layout_weight="1.6"
                     android:gravity="center"
-                    android:padding="16dp"
-                    android:orientation="vertical">
+                    android:orientation="vertical"
+                    android:padding="16dp">
 
 
                     <com.google.android.material.textview.MaterialTextView
@@ -127,9 +65,9 @@
                     <com.google.android.material.textview.MaterialTextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
                         android:text="My nasheed summary..."
                         android:textAppearance="@style/TextAppearance.Material3.BodySmall"
-                        android:layout_marginBottom="10dp"
                         android:textColor="?colorOutline" />
 
                     <com.google.android.material.button.MaterialButton
@@ -154,20 +92,13 @@
         <androidx.recyclerview.widget.RecyclerView
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_weight="1"
             android:fadingEdgeLength="16dp"
             android:requiresFadingEdge="vertical"
             tools:itemCount="9"
             tools:listitem="@layout/item_song" />
 
 
-        <com.google.android.material.bottomnavigation.BottomNavigationView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_gravity="bottom"
-            app:menu="@menu/main_nav_menu" />
     </LinearLayout>
-
 
     <com.google.android.material.search.SearchView
         android:id="@+id/search_view"

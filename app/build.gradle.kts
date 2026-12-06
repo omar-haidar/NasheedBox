@@ -47,4 +47,5 @@ dependencies {
     implementation(libs.androidx.startup.runtime)
     implementation(libs.androidx.interpolator)
     implementation(libs.androidx.media)
+    implementation("androidx.transition:transition:1.5.1")
 }
